@@ -96,8 +96,6 @@ export EDITOR='nvim'
 
 # Brew Shell Completion
 eval "$(brew shellenv)"
-autoload -Uz compinit
-compinit
 
 # Compilation flags
 # export ARCHFLAGS="-arch $(uname -m)"
